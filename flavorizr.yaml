@@ -11,6 +11,17 @@ flavors:
       bundleId: "com.youssefguba.todo_app.dev"
 
 
+  staging:
+    app:
+      name: "Todo Staging App"
+
+    android:
+      applicationId: "com.youssefguba.todo_app.stg"
+
+    ios:
+      bundleId: "com.youssefguba.todo_app.stg"
+
+
   production:
     app:
       name: "Todo App"
