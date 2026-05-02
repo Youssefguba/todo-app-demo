@@ -1,0 +1,20 @@
+flavors:
+
+  develop:
+    app:
+      name: "Todo Dev App"
+
+    android:
+      applicationId: "com.youssefguba.todo_app.dev"
+
+    ios:
+      bundleId: "com.youssefguba.todo_app.dev"
+
+
+  production:
+    app:
+      name: "Todo App"
+    android:
+      applicationId: "com.youssefguba.todo_app"
+    ios:
+      bundleId: "com.youssefguba.todo_app"

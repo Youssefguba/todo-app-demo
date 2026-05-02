@@ -1,0 +1,6 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+
+ASSET_PREFIX=develop
+BUNDLE_NAME=Todo Dev App
+BUNDLE_DISPLAY_NAME=Todo Dev App
